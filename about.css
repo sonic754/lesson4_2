@@ -1,0 +1,117 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+.container{
+max-width: 90%;
+margin: 0 auto;
+}
+nav{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 20px 0px;
+}
+nav ul{
+list-style: none;
+display: flex;
+gap: 30px;
+}
+nav ul a{
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    color: #333333;
+}
+header{
+background-color: #f3d7b7;
+}
+.header__text h2{
+    font-weight: 700;
+    font-size: 64px;
+}
+.header__text p{
+    width: 372px;
+    margin-top: 72px;
+}
+.header__content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__img{
+    position: relative;
+    margin: 120px 0;
+}
+.animationImg{
+    position: absolute;
+    left: -100px;
+    top: -100px;
+    animation: Pishalka 3s infinite;
+}
+@keyframes Pishalka{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+    transform: rotate(360deg);
+    }
+}
+main{
+background-color: white;
+height: 740.0004272460938px;
+}
+.header__text_2 h2{
+    font-weight: 700;
+    font-size: 48px;
+    justify-content: start;
+}
+.header__text_2 p{
+    width: 522px;
+    margin-top: 72px;
+    color: #333333;
+}
+.header__content_2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+.header__content_3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #C99B67;
+    height: 520px;
+    margin: 0 auto;
+    width: 1521px;
+}
+.header__text_3 h2{
+    font-weight: 700;
+    font-size: 48px;
+    justify-content: start;
+    color: #FFFFFF;
+    flex-wrap: wrap;
+    width: 40px;
+}
+.header__text_3 p{
+    width: 512px;
+    margin-top: 72px;
+    color: #FFFFFF;
+}
+.header__img_3{
+    margin: 120px 0;
+    margin-bottom: 400px;
+    margin-right: 40px;
+}
+.header__text_3 {
+margin-left: 50px;
+}
+.nav_2{
+  background-color: #F3D7B7;
+  height: 160px;
+  padding-left: 30px;
+  padding-right: 30px;
+  gap: 60px;
+}
